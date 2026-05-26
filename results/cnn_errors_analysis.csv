@@ -1,0 +1,198 @@
+filepath,true_label,pred_label,confidence
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/099a68fb-a30b-48b6-99ae-908449e48950___JR_Sept.L.S 2691.JPG,Septoria_leaf_spot,Spider_mites Two-spotted_spider_mite,0.73241705
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/a6a109c7-b0f1-4475-8b50-22681c59a909___Crnl_L.Mold 6551.JPG,Leaf_Mold,Late_blight,0.5243601
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/a873d860-abf2-4cce-8661-034d87ca61af___Com.G_TgS_FL 0964.JPG,Target_Spot,Early_blight,0.5587471
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/908a637d-2cba-4c03-ab03-4b41eae1470c___Matt.S_CG 7459.JPG,Septoria_leaf_spot,Early_blight,0.54826576
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/fac15e88-8950-4637-9bdc-26bca1e3ae8e___Com.G_TgS_FL 8169.JPG,Target_Spot,Tomato_mosaic_virus,0.3576946
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/1ec8d580-f7b5-481f-85af-f2370a29a330___GCREC_Bact.Sp 5620.JPG,Bacterial_spot,Tomato_Yellow_Leaf_Curl_Virus,0.89555854
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/0745df82-cfd3-498c-add3-1a4d20f281b2___JR_Sept.L.S 8430.JPG,Septoria_leaf_spot,Early_blight,0.5767027
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/61afbf50-6b68-4c7f-a068-d55f899e7775___RS_Late.B 7162.JPG,Late_blight,Target_Spot,0.33014968
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/2763c9bc-ecc6-4f1a-86a7-ef8ffa370420___RS_Erly.B 8422.JPG,Early_blight,Late_blight,0.64706933
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/8a1d3598-cd1d-4978-9e18-b5e205108540___RS_Erly.B 8315.JPG,Early_blight,Late_blight,0.88313705
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/dda6fd98-f44f-41fd-9e60-bd9e32117d5d___UF.GRC_BS_Lab Leaf 8652.JPG,Bacterial_spot,Tomato_Yellow_Leaf_Curl_Virus,0.6362084
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/49c8f57f-3418-45db-b807-6192c20dfc6a___RS_Erly.B 7784.JPG,Early_blight,Late_blight,0.92449594
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/0650f176-add9-444e-893e-707969054a43___JR_Sept.L.S 2722.JPG,Septoria_leaf_spot,Leaf_Mold,0.78495413
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/5999b12b-b580-486a-a50f-fcdf44d59b71___GCREC_Bact.Sp 6306.JPG,Bacterial_spot,Early_blight,0.7095976
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/16bead56-f62b-4b0a-8e90-6840f54f224a___Com.G_TgS_FL 0815.JPG,Target_Spot,Leaf_Mold,0.4337758
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/cb3bd866-dd84-4f7e-9226-b4a2a2c7f2ae___GH_HL Leaf 173.2.JPG,Late_blight,healthy,0.999311
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/c6802f8a-d9c0-47ea-bd12-cd51b3bd9ef2___GCREC_Bact.Sp 3058.JPG,Bacterial_spot,Early_blight,0.8128987
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/b6176eb3-1480-4d4e-b1d7-2d23e3e825c3___JR_Sept.L.S 8384.JPG,Septoria_leaf_spot,Early_blight,0.82168037
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/23e37ceb-929f-43ad-86fb-7bb3b9b97820___Com.G_SpM_FL 9297.JPG,Spider_mites Two-spotted_spider_mite,Early_blight,0.92509574
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/81b7c9e5-7041-4b93-b369-236093916a13___Com.G_SpM_FL 9440.JPG,Spider_mites Two-spotted_spider_mite,healthy,0.6767607
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/0ddf82ad-9004-4913-ac9c-d00333d7c858___Crnl_L.Mold 7089.JPG,Leaf_Mold,Tomato_Yellow_Leaf_Curl_Virus,0.70594627
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/5014af80-1e3c-4a8b-9722-f90e874cbf42___Crnl_L.Mold 8991.JPG,Leaf_Mold,Early_blight,0.78981256
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/9191536b-0dd5-4c85-935a-37fdab6e4fab___RS_Late.B 6042.JPG,Late_blight,Target_Spot,0.45049748
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/305388b4-9b47-499c-bbd5-4bf9db035da9___Matt.S_CG 2569.JPG,Septoria_leaf_spot,Late_blight,0.6918532
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/15a7cf58-3dd6-415e-a4e1-ec825aba252d___JR_Sept.L.S 8472.JPG,Septoria_leaf_spot,Early_blight,0.56661826
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/c8412a1c-4e61-4a35-9538-c3d3a7c46cbe___RS_Erly.B 7383.JPG,Early_blight,Bacterial_spot,0.61227673
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/927b90a6-6318-47b0-93fd-a1c33d2d36c5___GCREC_Bact.Sp 3641.JPG,Bacterial_spot,Tomato_Yellow_Leaf_Curl_Virus,0.63396305
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/70ef7eee-0584-44fc-9c5d-95b504554266___RS_Erly.B 7709.JPG,Early_blight,Late_blight,0.8098771
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/c1b84438-4e69-4366-b5be-ecb64351e836___JR_Sept.L.S 8441.JPG,Septoria_leaf_spot,Leaf_Mold,0.41996646
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/70953427-6b99-4bce-9340-640c5316f52a___Com.G_SpM_FL 9589.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.6408222
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/d6719276-d4fa-4c59-84a2-6a6b40e023f4___GCREC_Bact.Sp 3218.JPG,Bacterial_spot,Early_blight,0.5932802
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/f5f9f526-893f-467f-8345-75f707456b3a___Matt.S_CG 7511.JPG,Septoria_leaf_spot,Target_Spot,0.5405706
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_Yellow_Leaf_Curl_Virus/f77be740-83d8-4c10-a29c-0277a12ef23c___YLCV_GCREC 2098.JPG,Tomato_Yellow_Leaf_Curl_Virus,Early_blight,0.5374986
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/4913ff90-0ca7-43b5-a157-a8ab19e43f12___UF.GRC_BS_Lab Leaf 0537.JPG,Bacterial_spot,Late_blight,0.7694589
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/9e2cb710-5520-47b7-a32f-e50d566c8637___Matt.S_CG 2860.JPG,Septoria_leaf_spot,Tomato_Yellow_Leaf_Curl_Virus,0.4094871
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/fb69b46d-32bd-4d11-a60f-7eec788523c2___Matt.S_CG 6278.JPG,Septoria_leaf_spot,Bacterial_spot,0.7027101
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/41894074-149c-4543-9f3d-a022cc884b20___Com.G_SpM_FL 9429.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.49542147
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/116dd823-932b-41f0-b0b3-4a0bbd360f8f___Com.G_TgS_FL 0876.JPG,Target_Spot,Early_blight,0.92873925
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/ec76173b-c354-4711-9bb7-b38dae1ea5b4___Crnl_L.Mold 9074.JPG,Leaf_Mold,Spider_mites Two-spotted_spider_mite,0.5461436
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/a3f9c2ae-4fe3-4d7d-9812-2327e3da5f44___GCREC_Bact.Sp 6099.JPG,Bacterial_spot,Spider_mites Two-spotted_spider_mite,0.37283325
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/830824a7-c51d-477e-b987-19ae4d388f48___UF.GRC_BS_Lab Leaf 8838.JPG,Bacterial_spot,Tomato_Yellow_Leaf_Curl_Virus,0.6358895
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/910c7947-dc38-4cb3-8df5-69bee6796afa___RS_Late.B 6968.JPG,Late_blight,Early_blight,0.8019179
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/1ab6abd3-f48e-4176-9871-84e611f5b53f___Matt.S_CG 1363.JPG,Septoria_leaf_spot,Bacterial_spot,0.9093762
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/70640fa6-e8ff-416c-a8a1-256e754c9f2c___Com.G_TgS_FL 0947.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.45336926
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/f83250d9-6b08-4a6c-b135-8d80cc4f258e___Com.G_SpM_FL 1170.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.750108
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/d1f20bdd-d68d-470a-95af-5a3514a85e8d___Matt.S_CG 0923.JPG,Septoria_leaf_spot,Bacterial_spot,0.4882644
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/89f4682e-96b6-4eba-a8ce-b485b42175ef___Com.G_SpM_FL 8541.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.8858844
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/22faea13-4b3e-4d87-b80c-379755a7b747___RS_Erly.B 7852.JPG,Early_blight,Target_Spot,0.6254951
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/d674cbf6-0cdc-407a-97ea-c3f53f2c51e4___GH_HL Leaf 170.JPG,Late_blight,healthy,0.99908686
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/937ddfca-ced9-419b-b25d-314ec99847f7___Crnl_L.Mold 8726.JPG,Leaf_Mold,Late_blight,0.34316882
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/557ea0dc-f4bd-416f-9faa-e0c894c9d440___Matt.S_CG 7564.JPG,Septoria_leaf_spot,Leaf_Mold,0.5196822
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/a740fdd7-45f9-445f-a992-37005aa41d32___Crnl_L.Mold 6883.JPG,Leaf_Mold,Spider_mites Two-spotted_spider_mite,0.8770937
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/7a54f605-84c0-4344-8fbd-69bd6b34eebd___JR_Sept.L.S 8547.JPG,Septoria_leaf_spot,Early_blight,0.8314702
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_Yellow_Leaf_Curl_Virus/5785e621-7c0e-49cd-ac81-4a7a8612f678___YLCV_GCREC 5183.JPG,Tomato_Yellow_Leaf_Curl_Virus,Leaf_Mold,0.43372595
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/6cace5f6-3589-4fb9-bb64-bee6872b8467___UF.GRC_BS_Lab Leaf 0299.JPG,Bacterial_spot,Early_blight,0.7274218
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/f51330a5-e187-434f-add0-bd89f488eeee___RS_Erly.B 7699.JPG,Early_blight,Spider_mites Two-spotted_spider_mite,0.76442915
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/44902d94-0273-4f60-ae20-d0ea4b202452___RS_Late.B 5587.JPG,Late_blight,Tomato_Yellow_Leaf_Curl_Virus,0.53125155
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_Yellow_Leaf_Curl_Virus/9ce57451-465f-4bd8-86ad-5c1dab13155f___YLCV_GCREC 5130.JPG,Tomato_Yellow_Leaf_Curl_Virus,Early_blight,0.3362402
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/221cfaea-f871-4675-91fd-fab2cf534d69___Com.G_SpM_FL 9655.JPG,Spider_mites Two-spotted_spider_mite,healthy,0.56975496
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/61eef0a1-8005-47be-867f-576ee3507818___Keller.St_CG 1876.JPG,Septoria_leaf_spot,Bacterial_spot,0.34496683
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/82aa438d-e17c-4756-8464-59d8c49497e9___GCREC_Bact.Sp 3245.JPG,Bacterial_spot,Early_blight,0.5222884
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/7bf7886a-7ec1-4f4a-92be-5d18b6450ee1___JR_Sept.L.S 8362.JPG,Septoria_leaf_spot,Early_blight,0.67525804
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/a8db14be-ab96-44bb-ae9c-fb3df15fb93e___Matt.S_CG 1063.JPG,Septoria_leaf_spot,Early_blight,0.7869907
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/9252cc55-7007-4d2f-871b-6fafff4068c8___Crnl_L.Mold 6776.JPG,Leaf_Mold,Early_blight,0.24759817
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/435f78a8-70a8-4df9-b227-c6230301a17e___RS_Late.B 6672.JPG,Late_blight,Target_Spot,0.35368827
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/cbbe1216-6d33-4a63-9985-f5b1a2120027___Crnl_L.Mold 6625.JPG,Leaf_Mold,Tomato_Yellow_Leaf_Curl_Virus,0.84916085
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/36c530f3-b5e1-414b-ab82-198e8d66ebab___Com.G_SpM_FL 8460.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.55170155
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/518cbf00-c59d-48ba-9bcb-e7db50d28524___Com.G_SpM_FL 1300.JPG,Spider_mites Two-spotted_spider_mite,Tomato_mosaic_virus,0.59822655
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/e68c0e5a-9d55-4b19-956a-ca7de83b3135___Com.G_TgS_FL 7964.JPG,Target_Spot,healthy,0.602038
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/fddfa96b-42a0-43f1-bbee-eac32d7caff7___Com.G_TgS_FL 9820.JPG,Target_Spot,Tomato_Yellow_Leaf_Curl_Virus,0.49292138
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/128451c9-2ad2-44b3-8188-82ee11bcb6d5___Com.G_SpM_FL 1157.JPG,Spider_mites Two-spotted_spider_mite,Tomato_mosaic_virus,0.6166449
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/3ed40b55-9410-41c7-91cd-1e2f771d5888___Matt.S_CG 7723.JPG,Septoria_leaf_spot,Late_blight,0.706306
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/ceec7525-b67e-43fc-8967-77d57133afba___RS_Late.B 5586.JPG,Late_blight,Tomato_Yellow_Leaf_Curl_Virus,0.56204236
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/c9f48a07-6bc4-4a62-a817-3b99a64160cc___UF.GRC_BS_Lab Leaf 1208.JPG,Bacterial_spot,Late_blight,0.41539866
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/1e06dafa-f977-4354-992e-3271f34a2344___Com.G_SpM_FL 9601.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.50050145
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/adf85c8b-07e2-4f8c-a04a-8a71094b97e6___Matt.S_CG 7530.JPG,Septoria_leaf_spot,Early_blight,0.5176071
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/0a7714a4-530b-49e0-821f-be8d33c588ac___Com.G_SpM_FL 1775.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.9149473
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/3596fc7f-e79e-44f5-862a-f177db2960f6___RS_Erly.B 6386.JPG,Early_blight,Bacterial_spot,0.8494299
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/2353ecb8-d1bb-4e2c-bb0f-7a0c90b5cdf4___UF.GRC_BS_Lab Leaf 8717.JPG,Bacterial_spot,Septoria_leaf_spot,0.4439746
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/50d3e666-8d65-4f36-a9e8-59b136c28739___Com.G_TgS_FL 0689.JPG,Target_Spot,healthy,0.94558734
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/9c35d282-72c1-458b-b430-2cefb43bebad___Com.G_TgS_FL 9883.JPG,Target_Spot,Late_blight,0.31620654
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/e56bc72a-6c24-4746-bd53-741c470e1be2___RS_Late.B 4990.JPG,Late_blight,Early_blight,0.62457925
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/d6a9f74c-1b76-4b09-860c-2a68fb605c4f___Crnl_L.Mold 6894.JPG,Leaf_Mold,Tomato_Yellow_Leaf_Curl_Virus,0.4550879
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/d8674a0f-a63f-4d10-852a-4913ba977823___GHLB2 Leaf 8568.JPG,Late_blight,Tomato_Yellow_Leaf_Curl_Virus,0.9859561
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/4cbe4896-66b5-4834-8eb7-5baf49ed2f7d___RS_Erly.B 8354.JPG,Early_blight,Late_blight,0.8273261
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/a3938779-9d9f-4e45-a397-7b5abd13f6ba___JR_Sept.L.S 2700.JPG,Septoria_leaf_spot,Target_Spot,0.4963106
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/422802e1-cee5-43b7-b735-7f90b5e5d4e2___RS_Erly.B 7349.JPG,Early_blight,Leaf_Mold,0.47837114
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/3aa670b8-1a95-41cb-8b98-bf498970f33e___UF.GRC_BS_Lab Leaf 8771.JPG,Bacterial_spot,Tomato_Yellow_Leaf_Curl_Virus,0.66641325
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/fbbb8eca-408d-476e-b9a0-b0162f66506c___Matt.S_CG 7728.JPG,Septoria_leaf_spot,Late_blight,0.74564797
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/47082588-ba81-435b-a99b-6563eb2dbe7a___Com.G_TgS_FL 9817.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.5432003
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/ad6dbb38-c44c-40c9-a6d8-8fc1d928e5de___GCREC_Bact.Sp 3775.JPG,Bacterial_spot,Late_blight,0.5039097
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/f396912f-435f-4802-a756-b373d5461373___Com.G_SpM_FL 1350.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.5821535
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/9f496d43-f56d-4afa-99d9-7ac5fc9d9966___RS_Erly.B 9419.JPG,Early_blight,Late_blight,0.55879414
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/f67df1b4-1b28-48c4-96cb-1c31d3ce7e66___UF.GRC_BS_Lab Leaf 0368.JPG,Bacterial_spot,Spider_mites Two-spotted_spider_mite,0.3908808
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/8ae9dedf-3ec2-4207-b8b5-eb8978658e68___Com.G_TgS_FL 9675.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.7437047
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/dc425296-15d3-45ba-95b9-018fc4494e1e___GCREC_Bact.Sp 5682.JPG,Bacterial_spot,Early_blight,0.65937257
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/256f372d-a298-423d-87b4-dc1019516864___Com.G_SpM_FL 1352.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.980991
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/0bc63b4c-e41b-4338-a8ac-af664048fdbb___Crnl_L.Mold 6913.JPG,Leaf_Mold,Tomato_Yellow_Leaf_Curl_Virus,0.6312622
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/8b7b2dbe-cb3d-4ab1-a487-7c7d5553b796___RS_Erly.B 7448.JPG,Early_blight,Target_Spot,0.6772511
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/f3d54943-501d-41ee-a07d-541dd03ff14c___Matt.S_CG 6802.JPG,Septoria_leaf_spot,Early_blight,0.7219686
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/c5ab9d87-f1bf-4fce-8133-c80ac2d52dd5___RS_Erly.B 7849.JPG,Early_blight,Tomato_mosaic_virus,0.72403157
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/fcbc5323-1679-416c-bb10-534e686f21bd___RS_Erly.B 7801.JPG,Early_blight,Spider_mites Two-spotted_spider_mite,0.81819284
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/61f57acc-088f-45e0-b0b5-860120082ae9___RS_Erly.B 7388.JPG,Early_blight,Leaf_Mold,0.46097368
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/fcf97241-bd84-4829-b326-72590a3f4f59___RS_Erly.B 7555.JPG,Early_blight,Tomato_Yellow_Leaf_Curl_Virus,0.81721085
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/30479f05-421c-4598-8e91-4e2c6722c450___UF.GRC_BS_Lab Leaf 0538.JPG,Bacterial_spot,Late_blight,0.93929857
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/a6041f09-68f2-4865-ad78-81018617d2c4___RS_Erly.B 6450.JPG,Early_blight,Leaf_Mold,0.6816007
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/5b247678-19af-4134-941e-de7bb39cee22___UF.GRC_BS_Lab Leaf 8800.JPG,Bacterial_spot,Early_blight,0.5280082
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/b433dcf3-c57d-4f5e-9116-5aaeecbaef01___GCREC_Bact.Sp 3715.JPG,Bacterial_spot,Early_blight,0.4958113
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/577380e5-8b20-4ae2-bae5-f7442c3fe70c___JR_Sept.L.S 8535.JPG,Septoria_leaf_spot,Tomato_mosaic_virus,0.4922041
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/d67b224c-b089-430d-b185-dfae7b7a5a9e___Keller.St_CG 1950.JPG,Septoria_leaf_spot,Tomato_mosaic_virus,0.72020507
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___healthy/07776423-f0af-455c-a7c1-36215c7e7097___RS_HL 0321.JPG,healthy,Target_Spot,0.4947095
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/534dba84-d298-46bc-ac4a-c23e7c982ee4___RS_Late.B 4993.JPG,Late_blight,Early_blight,0.38763008
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/5aac391c-87ed-44cd-84f0-a7bf235003fd___RS_Late.B 4842.JPG,Late_blight,Target_Spot,0.34710765
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/781e93a9-2059-42de-8075-658033a6abf7___RS_Late.B 6075.JPG,Late_blight,Spider_mites Two-spotted_spider_mite,0.38187733
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/56a71742-bb4c-4fde-8f21-5ebc5f37514d___GCREC_Bact.Sp 5738.JPG,Bacterial_spot,Tomato_Yellow_Leaf_Curl_Virus,0.8489073
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/739aeace-c05e-4cca-93e6-3bf96c7c6b44___Com.G_TgS_FL 0820.JPG,Target_Spot,healthy,0.5450371
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/ef5f4371-8cb7-4eff-900e-7290201af53e___JR_Sept.L.S 8393.JPG,Septoria_leaf_spot,Early_blight,0.56608903
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/6a04517f-4377-4f85-a0de-96cdf3491896___Matt.S_CG 6236.JPG,Septoria_leaf_spot,Early_blight,0.60002834
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/7dbcdc64-8646-4251-8253-22361604a72f___Com.G_TgS_FL 9717.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.5440902
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/e769b3f0-9c74-4bc7-b9a4-8da25d2e833d___Com.G_TgS_FL 7979.JPG,Target_Spot,Early_blight,0.27465013
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/d4d1505c-7798-4961-a44a-c190c3dd2b55___Com.G_TgS_FL 9997.JPG,Target_Spot,Early_blight,0.42155263
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/35fc2de1-f8e1-4ceb-b3fd-6cead6562333___Com.G_TgS_FL 8143.JPG,Target_Spot,healthy,0.35970998
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/a2fe6396-b6dc-4921-b122-4c5cfc80f4d0___Com.G_TgS_FL 8269.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.5110544
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/f7682a27-eeb7-4e22-89f0-df8531c5fb8f___RS_Erly.B 7728.JPG,Early_blight,Late_blight,0.6039215
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/2a686a22-3384-43b6-a0e1-4b176ebde206___Com.G_SpM_FL 9635.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.5521175
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/cf2e943e-c8d7-43eb-a137-72f6b67b187a___RS_Late.B 7192.JPG,Late_blight,Early_blight,0.9182494
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/e38e01c9-c22c-41d9-9391-7f0227cfc666___Matt.S_CG 1373.JPG,Septoria_leaf_spot,Bacterial_spot,0.463037
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/7688c6b6-910a-4f6f-854e-e00bf11ce9b0___UF.GRC_BS_Lab Leaf 9045.JPG,Bacterial_spot,Tomato_Yellow_Leaf_Curl_Virus,0.81222016
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/d8dc43cb-1b98-439f-afd4-257b445dd6b8___Com.G_TgS_FL 1010.JPG,Target_Spot,Early_blight,0.5317651
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/1f11a23b-8dd3-4fc8-82cf-235cfcdaf5b2___Matt.S_CG 2783.JPG,Septoria_leaf_spot,Leaf_Mold,0.44068286
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/b89c2f63-53ee-4454-87b0-013f0974e8c3___Matt.S_CG 6605.JPG,Septoria_leaf_spot,Early_blight,0.432261
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/fb798dfa-5365-4180-b4ce-e46ce5aa9de7___Com.G_SpM_FL 9034.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.71638155
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/bfd0d33e-8230-4571-8e53-7059a4759653___Com.G_TgS_FL 0787.JPG,Target_Spot,Leaf_Mold,0.32474226
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/900402d8-2d24-4d8b-b7b2-556bf2124e1b___Com.G_SpM_FL 9437.JPG,Spider_mites Two-spotted_spider_mite,healthy,0.56773305
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/943b6e80-60ff-4c44-b8a4-c5591da9b8e9___Com.G_SpM_FL 9636.JPG,Spider_mites Two-spotted_spider_mite,Target_Spot,0.4979069
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_mosaic_virus/55117128-4dcf-4b3a-bde6-9f42a18d4b24___PSU_CG 2377.JPG,Tomato_mosaic_virus,Spider_mites Two-spotted_spider_mite,0.46847987
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/0d7a68e9-3df0-4ef8-88f7-c0a202725c5d___RS_Late.B 6787.JPG,Late_blight,Early_blight,0.62695473
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/d60c253c-b97e-4076-8eac-bae34e1bbdc9___RS_Erly.B 7749.JPG,Early_blight,Leaf_Mold,0.39846772
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/0c32d6d5-bf5b-4904-8108-d7a901f2cb6b___UF.GRC_BS_Lab Leaf 8662.JPG,Bacterial_spot,Target_Spot,0.55108374
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/f718db12-7a16-437d-905c-f804e21383c8___Com.G_SpM_FL 1353.JPG,Spider_mites Two-spotted_spider_mite,healthy,0.6904904
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/c06b8139-8834-4755-b335-d1041d082aae___JR_Sept.L.S 2536.JPG,Septoria_leaf_spot,Target_Spot,0.30961365
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/5861c715-d027-48e4-accd-b54ea2f52195___Matt.S_CG 6377.JPG,Septoria_leaf_spot,Bacterial_spot,0.86670357
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/460e4daf-39e2-48d0-9a85-52442fc36e14___RS_Late.B 6688.JPG,Late_blight,Leaf_Mold,0.4652634
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/ff03c1b7-ae44-4b97-b0c8-ec2c6ca7f4e5___GHLB2ES Leaf 63.1.JPG,Late_blight,Early_blight,0.61217505
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/68cf01d5-6039-4114-a073-07437f37cbe3___Matt.S_CG 1283.JPG,Septoria_leaf_spot,Bacterial_spot,0.45163175
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/8f6562ec-69b1-4d97-85be-844034c98c4d___RS_Erly.B 7569.JPG,Early_blight,Spider_mites Two-spotted_spider_mite,0.51290756
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/f3973c52-56d8-49e7-aded-746189374eb8___GCREC_Bact.Sp 3242.JPG,Bacterial_spot,Early_blight,0.6510464
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/0406a9d1-1b4e-42e2-814b-e03e525a51b2___RS_Late.B 5224.JPG,Late_blight,Early_blight,0.7633321
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/919a61ac-2dc9-4eb7-8503-3b04fc0ce109___UF.GRC_BS_Lab Leaf 0303.JPG,Bacterial_spot,Early_blight,0.74564815
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/413f7280-43ce-4f09-983c-8266588a6e67___RS_Late.B 7088.JPG,Late_blight,Early_blight,0.75444585
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_mosaic_virus/3ecbb7b8-ad66-4944-886e-de2ae2c2c35e___PSU_CG 2095.JPG,Tomato_mosaic_virus,Spider_mites Two-spotted_spider_mite,0.68850076
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/80c0ed57-74c8-4e02-9cd4-5c29ae099594___RS_Erly.B 6447.JPG,Early_blight,Leaf_Mold,0.55490655
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/80b30519-3893-4ce1-89f2-49230f25ccad___Matt.S_CG 1529.JPG,Septoria_leaf_spot,Tomato_mosaic_virus,0.7022691
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/e9c43f84-89b5-4e72-b6fd-da5698f342c2___Com.G_TgS_FL 9965.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.67581683
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/25942223-0e8b-43f0-af12-f156ff075486___Com.G_SpM_FL 1560.JPG,Spider_mites Two-spotted_spider_mite,Leaf_Mold,0.95063215
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/be3326b5-c152-464d-8803-21ca7149e6db___Com.G_SpM_FL 1663.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.6697996
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/27e28fcf-bc3e-4c0e-96c7-a0d845064dc2___Com.G_SpM_FL 8478.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.56286836
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Late_blight/a06d18d4-0c8d-4ebc-ba9b-19f004a67eea___GHLB2ES Leaf 63.JPG,Late_blight,Early_blight,0.75654876
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/d099777c-8b33-4924-af9e-d3dd96c2de37___RS_Erly.B 7790.JPG,Early_blight,Septoria_leaf_spot,0.47549093
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/d6ac1972-b67c-422e-b81d-11f2f1d9ec5f___RS_Erly.B 9435.JPG,Early_blight,Late_blight,0.56053084
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/2b2c841a-f3e8-4861-83d4-c00eaace0049___Com.G_TgS_FL 9897.JPG,Target_Spot,Septoria_leaf_spot,0.50466484
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/f2be0eb5-213e-44f1-b618-4d329e04b6a4___JR_Sept.L.S 8494.JPG,Septoria_leaf_spot,Spider_mites Two-spotted_spider_mite,0.50854427
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/0ebf0c98-aeb9-4630-afa0-0c9a2dc32995___Matt.S_CG 6233.JPG,Septoria_leaf_spot,Early_blight,0.8066193
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/7ee4836e-8c31-4c01-bd17-382df20083dc___Com.G_SpM_FL 9493.JPG,Spider_mites Two-spotted_spider_mite,Tomato_mosaic_virus,0.9407456
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/72de301a-fe75-43e7-a7d2-1ee60500b652___Com.G_TgS_FL 9939.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.60346144
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/92ad5b62-cec5-424b-81a6-38b6c40c0c89___GCREC_Bact.Sp 6042.JPG,Bacterial_spot,Early_blight,0.70192456
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/8d70db5b-7916-4397-836d-6a73a2faaead___RS_Erly.B 6330.JPG,Early_blight,Tomato_Yellow_Leaf_Curl_Virus,0.7764045
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/621d2c81-5c1c-4ad1-b0a3-db1b74530f5a___Matt.S_CG 1073.JPG,Septoria_leaf_spot,Early_blight,0.44759122
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_mosaic_virus/d53047af-8624-4c80-a2be-8aa9ea6f0a35___PSU_CG 2208.JPG,Tomato_mosaic_virus,Tomato_Yellow_Leaf_Curl_Virus,0.9046955
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_Yellow_Leaf_Curl_Virus/46476c84-3651-4706-af74-ccda9fb43719___UF.GRC_YLCV_Lab 08496.JPG,Tomato_Yellow_Leaf_Curl_Virus,Early_blight,0.309725
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/a8c2dd2d-45fc-4ab3-8726-95df9a7790a0___Com.G_TgS_FL 0662.JPG,Target_Spot,Tomato_mosaic_virus,0.44577822
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/eccda975-ab26-41a3-939a-7e820e53dab4___Com.G_TgS_FL 9792.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.62061626
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/dbf92257-e88c-45b3-b5c4-0731bab518e3___Com.G_SpM_FL 1297.JPG,Spider_mites Two-spotted_spider_mite,Tomato_mosaic_virus,0.5208776
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/a14df6fa-024d-46d4-83ef-52d4d76c8f8c___Com.G_SpM_FL 8685.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.8834467
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/f8e698ff-5f4d-4735-ae53-1daf38c49d46___Crnl_L.Mold 6536.JPG,Leaf_Mold,Late_blight,0.5307398
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_Yellow_Leaf_Curl_Virus/13c86d01-0086-4a2a-8215-7a50f9bf4dfa___YLCV_GCREC 2075.JPG,Tomato_Yellow_Leaf_Curl_Virus,Spider_mites Two-spotted_spider_mite,0.65657485
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/345b59b4-87fd-43a2-9783-fed3e492c4d7___RS_Erly.B 7402.JPG,Early_blight,Spider_mites Two-spotted_spider_mite,0.48885027
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/298f6d1d-401b-498a-9909-a0e53ba0424c___Com.G_SpM_FL 8940.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.942503
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/efd5cf0c-f431-4190-911f-edfbcad47c2b___Matt.S_CG 6019.JPG,Septoria_leaf_spot,Late_blight,0.43455037
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/f78e3205-2a7f-43cf-988c-63aaf2179a5d___Crnl_L.Mold 6878.JPG,Leaf_Mold,Spider_mites Two-spotted_spider_mite,0.7823141
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Leaf_Mold/fb134b57-4763-4598-a0ee-ec7aa7e95d35___Crnl_L.Mold 6695.JPG,Leaf_Mold,Early_blight,0.8113451
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/15e6ea48-3815-4e37-a901-e2fbeea1b78c___Com.G_TgS_FL 7870.JPG,Target_Spot,Leaf_Mold,0.5288743
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/03882a7e-b80a-4c12-b4bb-5d03c88a8c4b___Com.G_SpM_FL 8730.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.523397
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Tomato_mosaic_virus/d38e784f-9bbb-4c1f-84d1-3464ff0dbc16___PSU_CG 2103.JPG,Tomato_mosaic_virus,Spider_mites Two-spotted_spider_mite,0.90246046
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/af0d2ecc-72f9-40ca-ad16-b3ef9419e9ec___Com.G_SpM_FL 9559.JPG,Spider_mites Two-spotted_spider_mite,Tomato_mosaic_virus,0.87013566
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/5bd0232d-e941-400e-8b38-fa47a26d49a6___JR_Sept.L.S 2544.JPG,Septoria_leaf_spot,healthy,0.8183912
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/9b7cfdd0-77b2-4d9c-ba23-723b8c1fb65a___Com.G_TgS_FL 1058.JPG,Target_Spot,Spider_mites Two-spotted_spider_mite,0.7906346
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/b4d37218-1f10-4232-8eeb-dd4106f0f1af___RS_Erly.B 7702.JPG,Early_blight,Spider_mites Two-spotted_spider_mite,0.42861116
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/0d8187e2-00e2-40e7-b1a5-c94db561057c___JR_Sept.L.S 8439.JPG,Septoria_leaf_spot,Tomato_mosaic_virus,0.4991993
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Spider_mites Two-spotted_spider_mite/9a2d269c-c16c-4912-9dc6-68cb066d469b___Com.G_SpM_FL 9464.JPG,Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,0.87603086
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Bacterial_spot/30c04c65-4c7c-4b4b-b9e9-0d7faea2716e___GCREC_Bact.Sp 3841.JPG,Bacterial_spot,Early_blight,0.80086154
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/8bf151ef-d3ca-47f9-b2d0-685ba9c5f229___Matt.S_CG 1453.JPG,Septoria_leaf_spot,Early_blight,0.4929986
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/1142c61e-5959-43fd-8745-fc95bc0b1b5f___JR_Sept.L.S 8378.JPG,Septoria_leaf_spot,Leaf_Mold,0.5116591
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Target_Spot/644c29d3-1aa8-456e-9eb3-825ac4d6eead___Com.G_TgS_FL 0796.JPG,Target_Spot,Early_blight,0.8566148
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/dc64e0f0-9f55-4341-b256-649bebd6ca75___RS_Erly.B 7785.JPG,Early_blight,Late_blight,0.7679379
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Septoria_leaf_spot/d5380a5d-03bb-46d1-ae25-b245f3eec822___Matt.S_CG 7626.JPG,Septoria_leaf_spot,Early_blight,0.55904293
+/Users/filippopili/Documents/plant-disease-cv/data/tomato/Tomato___Early_blight/2179421c-3ce3-4581-8b65-17da6fffd3db___RS_Erly.B 7730.JPG,Early_blight,Spider_mites Two-spotted_spider_mite,0.5744442

@@ -1,0 +1,54 @@
+true,predicted,n_errors,pct_of_true
+Septoria_leaf_spot,Early_blight,16,6.037735849056604
+Bacterial_spot,Early_blight,12,3.761755485893417
+Early_blight,Late_blight,9,6.0
+Target_Spot,Spider_mites Two-spotted_spider_mite,9,4.265402843601896
+Late_blight,Early_blight,9,3.146853146853147
+Spider_mites Two-spotted_spider_mite,Target_Spot,9,3.571428571428571
+Spider_mites Two-spotted_spider_mite,Tomato_Yellow_Leaf_Curl_Virus,9,3.571428571428571
+Septoria_leaf_spot,Bacterial_spot,7,2.6415094339622645
+Bacterial_spot,Tomato_Yellow_Leaf_Curl_Virus,7,2.19435736677116
+Early_blight,Spider_mites Two-spotted_spider_mite,6,4.0
+Target_Spot,Early_blight,6,2.843601895734597
+Early_blight,Leaf_Mold,5,3.3333333333333335
+Septoria_leaf_spot,Leaf_Mold,5,1.8867924528301887
+Spider_mites Two-spotted_spider_mite,Tomato_mosaic_virus,5,1.984126984126984
+Leaf_Mold,Tomato_Yellow_Leaf_Curl_Virus,4,2.797202797202797
+Spider_mites Two-spotted_spider_mite,healthy,4,1.5873015873015872
+Septoria_leaf_spot,Tomato_mosaic_virus,4,1.509433962264151
+Bacterial_spot,Late_blight,4,1.2539184952978055
+Target_Spot,healthy,4,1.8957345971563981
+Septoria_leaf_spot,Late_blight,4,1.509433962264151
+Late_blight,Target_Spot,4,1.3986013986013985
+Leaf_Mold,Early_blight,3,2.097902097902098
+Leaf_Mold,Spider_mites Two-spotted_spider_mite,3,2.097902097902098
+Tomato_mosaic_virus,Spider_mites Two-spotted_spider_mite,3,5.357142857142857
+Late_blight,Tomato_Yellow_Leaf_Curl_Virus,3,1.048951048951049
+Tomato_Yellow_Leaf_Curl_Virus,Early_blight,3,0.3731343283582089
+Septoria_leaf_spot,Target_Spot,3,1.1320754716981132
+Target_Spot,Leaf_Mold,3,1.4218009478672986
+Leaf_Mold,Late_blight,3,2.097902097902098
+Early_blight,Tomato_Yellow_Leaf_Curl_Virus,2,1.3333333333333335
+Target_Spot,Tomato_mosaic_virus,2,0.9478672985781991
+Bacterial_spot,Spider_mites Two-spotted_spider_mite,2,0.6269592476489028
+Early_blight,Bacterial_spot,2,1.3333333333333335
+Early_blight,Target_Spot,2,1.3333333333333335
+Septoria_leaf_spot,Spider_mites Two-spotted_spider_mite,2,0.7547169811320755
+Late_blight,healthy,2,0.6993006993006993
+Target_Spot,Tomato_Yellow_Leaf_Curl_Virus,1,0.47393364928909953
+Tomato_mosaic_virus,Tomato_Yellow_Leaf_Curl_Virus,1,1.7857142857142856
+Tomato_Yellow_Leaf_Curl_Virus,Spider_mites Two-spotted_spider_mite,1,0.12437810945273632
+Tomato_Yellow_Leaf_Curl_Virus,Leaf_Mold,1,0.12437810945273632
+Late_blight,Spider_mites Two-spotted_spider_mite,1,0.34965034965034963
+Bacterial_spot,Septoria_leaf_spot,1,0.3134796238244514
+Late_blight,Leaf_Mold,1,0.34965034965034963
+Spider_mites Two-spotted_spider_mite,Leaf_Mold,1,0.3968253968253968
+Spider_mites Two-spotted_spider_mite,Early_blight,1,0.3968253968253968
+Target_Spot,Septoria_leaf_spot,1,0.47393364928909953
+Septoria_leaf_spot,Tomato_Yellow_Leaf_Curl_Virus,1,0.37735849056603776
+Target_Spot,Late_blight,1,0.47393364928909953
+Bacterial_spot,Target_Spot,1,0.3134796238244514
+Early_blight,Tomato_mosaic_virus,1,0.6666666666666667
+Early_blight,Septoria_leaf_spot,1,0.6666666666666667
+Septoria_leaf_spot,healthy,1,0.37735849056603776
+healthy,Target_Spot,1,0.42016806722689076

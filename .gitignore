@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+
+# Datasets and large files
+data/
+*.zip
+
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# macOS system files
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Heavy model files
+*.pth
+*.h5
+*.joblib
+
+# IDE files
+.vscode/
+.idea/
