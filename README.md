@@ -39,8 +39,7 @@ plant-disease-cv/
 ├── src/                              # Python modules
 │   ├── dataset_split.py              # stratified 70/15/15 train/val/test split
 │   ├── preprocessing.py              # torchvision transforms (train/eval)
-│   ├── classical_model.py            # HOG + PCA + LinearSVC pipeline
-│   └── generate_technical_analysis.py# builds TECHNICAL_ANALYSIS.pdf from results/
+│   └── classical_model.py            # HOG + PCA + LinearSVC pipeline
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb     # class distribution, sample images
 │   ├── 02_preprocessing_test.ipynb   # preprocessing & augmentation demo
@@ -53,7 +52,7 @@ plant-disease-cv/
 │   ├── *.png                         # plots (confusion matrices, curves, Grad-CAM, …)
 │   └── *.csv                         # metric tables and error analyses
 ├── data/tomato/                      # PlantVillage Tomato images (10 class folders)
-├── TECHNICAL_ANALYSIS.pdf            # 9-page technical report (regenerable, see below)
+├── TECHNICAL_ANALYSIS.pdf            # 9-page technical report
 ├── requirements.txt
 └── README.md
 ```
@@ -253,16 +252,6 @@ fooled by lesion appearance overlap between diseases.
 A 9-page PDF report ([TECHNICAL_ANALYSIS.pdf](TECHNICAL_ANALYSIS.pdf)) covers
 the full exam brief: Problem Statement, Methodology, Experimental Results,
 Failure Analysis, and Ethical Considerations.
-
-The document is **regenerable** — all numbers and figures are read at runtime
-from the CSVs and PNGs already in `results/`, so re-running the script
-after a fresh training pass keeps the report in sync:
-
-```bash
-python src/generate_technical_analysis.py
-```
-
-`fpdf2` (already in `requirements.txt`) is the only extra dependency.
 
 ## Notes
 

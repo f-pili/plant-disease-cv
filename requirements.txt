@@ -20,7 +20,6 @@ grad-cam==1.5.5
 
 # Utilities
 tqdm==4.67.3
-fpdf2==2.8.7
 
 # Notebook environment
 jupyterlab==4.5.7
