@@ -69,7 +69,7 @@ plant-disease-cv/
 ### 1. Clone and create the environment
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/f-pili/plant-disease-cv.git
 cd plant-disease-cv
 
 python -m venv venv
